@@ -13,15 +13,13 @@ Requires a category name.
 #### Item
 The div within which the product information is displayed with links to the product page.
 
-requires item  information listed below minus quantity and description and keywords
+requires item  information listed below minus quantity, description and keywords
 
 #### button 
  
 requires buttonType for CSS properties and buttonText. 
 
 
-## Props Needed
-An array of products set out something like this. 
 
 ### Suggested Data Structure
 ```javascript
