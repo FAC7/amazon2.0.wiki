@@ -21,7 +21,7 @@ Once you have imported the dbHelpers, they can be used to retrieve categories an
   categories: '["clothing","women","global"]' }
 ```
 
-Likewise, `dbHelpers.getProductsByCategories(['clothing', 'women'], (x) => console.log(x))` will log: 
+Likewise, `dbHelpers.getProductsByCategories(['clothing', 'women']).then((x) => console.log(x))` will log: 
 
 ```javascript
 ['981eb5dc-7661-95b6-38c5-6bd6e9926666', '4dfdc9b6-85a8-95ae-0989-b80c5fc7c424', '39d133c4-e620-affd-0c05-b891f79c3fce', 'aa8e4a06-a180-795d-c064-245bb6087170' .....etc...]
