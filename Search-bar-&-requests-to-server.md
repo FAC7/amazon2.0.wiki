@@ -4,10 +4,8 @@ The search button should make a request to the server. The request url will cont
 * **categories**: the categories that have been selected (clicked) from the dropdown menu
 
 ## Sample URL formats
-* If no category has been selected, search for "beauty makeup":
-``` /search?q=beauty%20makeup&categories=
-* Categories Health and Sports selected, search "vitamin supplements":
-```/search?q=vitamin%20%supplements&categories=Health,Sports
+* If no category has been selected, search for "beauty makeup":```/search?q=beauty%20makeup&categories=```
+* Categories Health and Sports selected, search "vitamin supplements":```/search?q=vitamin%20%supplements&categories=Health,Sports```
 
 ## Database calls
 The server will handle the request and call the database based on the url parameters, by calling the dbHelpers "getSearchResults" method, passing:
