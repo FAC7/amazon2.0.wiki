@@ -1,11 +1,11 @@
-It is now possible to populate the database with around 300 products from various categories which have been scraped from Argos. To do this, pull from master and cd into `backend/lib/populateDB`. Run `npm i` to make sure you have redis installed. Start the redis server with `redis-server`. Then open a new tab in terminal and run the command `node --harmony_destructuring populateDB.js`. This will populate your database.
+It is now possible to populate the database with around 300 products from various categories which have been scraped from Argos. To do this, start `redis-server`from your CLI (you must have redis installed), `cd backend`, and start up a server `npm run nodemon`. Go to your browser and make a get request with [http://localhost:4000/populateDB](http://localhost:4000/populateDB).
 
 Products are stored as hashes, with UUIDs as their keys. They can be accessed through the dbHelpers.js functions, which must be imported into other files and invoked with a client parameter like so: 
 ```javascript
 const client = require('./../redis.js')
 const dbHelpers = require('./../dbHelpers.js')(client)
 ```
-(Unless you are testing, you should import the client from `redis.js`.)
+(Unless you are testing, you should import the client from `redis.js`.) Please do not import the client at the top of `server.js` or the tests will be hanging (and ultimately you will not be able to make a pull request).
 
 Once you have imported the dbHelpers, they can be used to retrieve categories and individual products from the database. `dbHelpers.getProductById('383a13e3-ad02-e854-fbb0-858a628a3809').then((x) => console.log(x))` will log something like: 
 
