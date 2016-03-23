@@ -1,4 +1,8 @@
-It is now possible to populate the database with around 300 products from various categories which have been scraped from Argos. To do this, start `redis-server`from your CLI (you must have redis installed), `cd backend`, and start up a server `npm run nodemon`. Go to your browser and make a get request with [http://localhost:4000/populateDB](http://localhost:4000/populateDB).
+It is now possible to populate the database with around 300 products from various categories which have been scraped from Argos. To do this:
+
+* start `redis-server`from your CLI (you must have redis installed);
+* `cd backend`, and start up a server `npm run nodemon`;
+* Go to your browser and make a get request with [http://localhost:4000/populateDB](http://localhost:4000/populateDB).
 
 Products are stored as hashes, with UUIDs as their keys. They can be accessed through the dbHelpers.js functions, which must be imported into other files and invoked with a client parameter like so: 
 ```javascript
